@@ -6,3 +6,8 @@
 * Comments per chapter and per series itself
 * Cross-platform functionality for IOS, Android, and later PC
 ## Suggested stack:
+PostgreSQL - Database
+Drogon - Backend
+QT? - Frontend
+Self-Hosted
+
